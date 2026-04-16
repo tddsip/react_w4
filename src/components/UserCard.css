@@ -1,0 +1,76 @@
+.user-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  border: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.user-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.dark .user-card {
+  background-color: #262626;
+  border-color: #434343;
+}
+
+.user-header {
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 1rem;
+}
+
+.dark .user-header {
+  border-bottom-color: #434343;
+}
+
+.user-header h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.3rem;
+  color: #000;
+}
+
+.dark .user-header h3 {
+  color: white;
+}
+
+.user-username {
+  color: #666;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.dark .user-username {
+  color: #999;
+}
+
+.user-details {
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.user-details p {
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.dark .user-details p {
+  color: #e0e0e0;
+}
+
+.user-details strong {
+  color: #1890ff;
+  font-weight: 600;
+}
+
+.user-details a {
+  color: #1890ff;
+  word-break: break-all;
+}
+
+.user-details a:hover {
+  text-decoration: underline;
+}

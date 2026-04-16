@@ -1,0 +1,31 @@
+.app {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.app.light {
+  background-color: #ffffff;
+  color: rgba(0, 0, 0, 0.87);
+}
+
+.app.dark {
+  background-color: #141414;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+.main-content.light {
+  background-color: #fafafa;
+}
+
+.main-content.dark {
+  background-color: #0a0a0a;
+}

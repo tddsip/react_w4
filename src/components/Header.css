@@ -1,0 +1,51 @@
+.header {
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s, border-color 0.3s;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.header.light {
+  background-color: #ffffff;
+  color: rgba(0, 0, 0, 0.87);
+  border-bottom-color: #f0f0f0;
+}
+
+.header.dark {
+  background-color: #202020;
+  color: rgba(255, 255, 255, 0.85);
+  border-bottom-color: #434343;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.theme-toggle {
+  padding: 0.6em 1.2em;
+  font-size: 0.95rem;
+  font-weight: 500;
+  background-color: #1890ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background-color: #0050b3;
+  transform: scale(1.05);
+}
+
+.theme-toggle.light {
+  background-color: #1890ff;
+}
+
+.theme-toggle.dark {
+  background-color: #177ddc;
+}
